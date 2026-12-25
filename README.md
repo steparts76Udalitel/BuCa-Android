@@ -5,7 +5,7 @@
 <img width="180" alt="download" src="https://github.com/user-attachments/assets/871c7b3b-00d0-4706-b206-29812d92b9f1" />
 <img width="180" alt="download" src="https://github.com/user-attachments/assets/f69cc880-4dfd-4f25-9fc1-ebc80bc65ed1" />
 <img width="180" alt="download" src="https://github.com/user-attachments/assets/49f4e995-5dd0-4ac3-8d48-0f17e11301f8" />
-
+<img width="180" alt="image" src="https://github.com/user-attachments/assets/4a5354cc-4a12-4466-95d6-8ac70c38eef6" />
 
 ### Основные возможности:
 - **Учёт бочек и ёмкостей:** контроль объёма, степени обжига, текущей крепости, статуса выдержки и реального возраста напитка с автоматическим пересчётом в **эквивалент 200-литровой бочки**.
