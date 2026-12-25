@@ -1,6 +1,7 @@
 ## BuhliCask — цифровой журнал винокура и учёт выдержки в бочках
 
 Автономное Android-приложение для контроля партий дистиллятов, бочечного парка и сроков созревания напитков. Все данные хранятся локально на устройстве — приложение работает полностью офлайн в погребе или мастерской без интернета.
+
 <img width="135" alt="download" src="https://github.com/user-attachments/assets/69dcc3ea-376c-4cf9-9654-884c75d7e213" />
 <img width="135" alt="download" src="https://github.com/user-attachments/assets/871c7b3b-00d0-4706-b206-29812d92b9f1" />
 <img width="135" alt="download" src="https://github.com/user-attachments/assets/f69cc880-4dfd-4f25-9fc1-ebc80bc65ed1" />
